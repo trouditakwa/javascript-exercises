@@ -1,12 +1,20 @@
-import './App.css';
-import Header from "./components/header/header";
+import "./App.css";
+import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
-function App(){
-  return(
-    <div className="App">
-      <Header/>
-      <Footer/>
-    </div>
-  );
+import Destinations from "./components/Destinations/Destinations";
+function App() {
+  return (
+    <>
+    <div className={App}>
+    <Header/>
+    <main>
+      <Destinations/>
+    </main>
+    <Footer/>
+
+    
+    </div></>
+  )
 }
+
 export default App
