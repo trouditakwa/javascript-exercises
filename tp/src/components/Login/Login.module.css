@@ -1,0 +1,83 @@
+/* Section connexion : même largeur et mêmes marges que les autres sections */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 40px 20px;      /* mets ici le même padding que ta section destinations */
+    margin: 0;
+    background: transparent; /* on garde le fond de la page */
+}
+
+/* Formulaire : prend toute la largeur de la section */
+.form {
+    background-color: white;
+    width: 100%;
+    max-width: 100%;         /* mets 350px si tu veux un formulaire étroit et centré */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Titre */
+.title {
+    text-align: center;
+    color: #333;
+    margin: 0 0 25px 0;
+}
+
+/* Labels */
+.label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Champs de saisie */
+.input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 14px;
+    background-color: white;
+    color: #333;
+}
+
+.input:focus {
+    border-color: #3498db;
+}
+
+/* Messages d'erreur */
+.error {
+    display: block;
+    color: red;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* Bouton */
+.button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #217dbb;
+}
